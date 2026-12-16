@@ -190,6 +190,37 @@ footer {
   }
 }
 
+.thumb {
+  display: block;
+  align-self: start;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--line);
+}
+
+.thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.work .role {
+  margin-top: 0.75rem;
+  color: var(--ink);
+}
+
+.work .more {
+  margin-top: 1rem;
+}
+
+@media (max-width: 55.99rem) {
+  .thumb {
+    margin-bottom: 0.75rem;
+  }
+}
+
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
